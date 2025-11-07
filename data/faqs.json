@@ -1,0 +1,191 @@
+[
+    {
+        "topic": "Portales Web del Gobierno de Tlaxcala",
+        "messages": [
+            {
+                "question": "¿Cuáles son los portales web principales del gobierno de Tlaxcala?",
+                "answer": "Portal Principal (tlaxcala.gob.mx): Es el sitio informativo principal. Contiene noticias, comunicados y el directorio de dependencias. Tlaxcala Digital (tlaxcaladigital.gob.mx): Es el catálogo oficial de los 883 trámites y servicios del estado. Detalla requisitos, costos y pasos a seguir. Incluye la herramienta 'Protesta Ciudadana' para reportar irregularidades. Oficina Virtual de Trámites y Servicios (af-oficina-virtual.sefintlax.gob.mx): Es la plataforma principal para realizar pagos y gestionar trámites de finanzas y control vehicular. Registro Civil (regcivil.tlaxcala.gob.mx): Portal informativo que dirige a la plataforma nacional para trámites como la obtención de actas de nacimiento en línea."
+            }
+        ]
+    },
+    {
+        "topic": "Constancia de No Antecedentes Penales",
+        "messages": [
+            {
+                "question": "¿Cómo obtengo la Constancia de No Antecedentes Penales en Tlaxcala?",
+                "answer": "Dependencia: Procuraduría General de Justicia del Estado (PGJE). Procedimiento: El trámite es 100% en línea. Ingresar al portal constanciasenlinea.pgjtlaxcala.gob.mx. Validar identidad con la CURP. Realizar el pago de derechos correspondiente. Descargar e imprimir el documento en formato PDF. Requisitos: CURP."
+            }
+        ]
+    },
+    {
+        "topic": "Constancia de No Inhabilitado",
+        "messages": [
+            {
+                "question": "¿Cómo solicito la Constancia de No Inhabilitado?",
+                "answer": "Dependencia: Secretaría de la Función Pública (gestión a través de la Oficina Virtual de Finanzas). Uso: Requerida para empleos en el servicio público. Procedimiento: Ingresar a la Oficina Virtual de Trámites y Servicios (af-oficina-virtual.sefintlax.gob.mx). Llenar la solicitud en línea. Generar la línea de captura y realizar el pago."
+            }
+        ]
+    },
+    {
+        "topic": "CURP",
+        "messages": [
+            {
+                "question": "¿Dónde puedo consultar e imprimir mi CURP?",
+                "answer": "Dependencia: Es un trámite federal gestionado por el Registro Nacional de Población (RENAPO). Procedimiento: Ingresar al portal federal gob.mx/curp. Consultar ingresando los datos personales o la clave CURP. Descargar el documento oficial. Costo: Gratuito. Ayuda para incidencias (ej. duplicidad): Llamar al 800 911 1111."
+            }
+        ]
+    },
+    {
+        "topic": "Trámites Vehiculares - Alta de Vehículo",
+        "messages": [
+            {
+                "question": "¿Cómo doy de alta un vehículo nuevo o usado en Tlaxcala?",
+                "answer": "Dependencia: Secretaría de Movilidad y Transporte (SMyT). Modalidad Híbrida (En línea y presencial): En línea: Crear una cuenta en la Oficina Virtual, ingresar el NIV del vehículo y llenar los formularios. En línea: Cargar los documentos requeridos en formato digital. Presencial: Agendar una cita en una de las 8 delegaciones de la SMyT para la validación de documentos originales. Pago: Una vez validados los documentos, se habilitará la opción de pago (en línea o generando orden para pagar en bancos/tiendas). Presencial: Tras confirmar el pago, se entregan placas, engomado y tarjeta de circulación. Modalidad Presencial: Acudir directamente a cualquiera de las delegaciones con los documentos requeridos."
+            }
+        ]
+    },
+    {
+        "topic": "Trámites Vehiculares en Línea",
+        "messages": [
+            {
+                "question": "¿Qué otros trámites vehiculares puedo hacer en línea?",
+                "answer": "La SMyT cuenta con 41 trámites vehiculares en línea a través de la Oficina Virtual (af-oficina-virtual.sefintlax.gob.mx). Los más comunes son: Baja vehicular, Canje de placas, Pago de tenencia y/o refrendo anual (solo requiere NIV y número de placa), Refrendo Anual de Concesiones (transporte público), Revista Vehicular (transporte público), Permiso Fuera de Ruta (transporte público)."
+            }
+        ]
+    },
+    {
+        "topic": "Oficinas de Movilidad y Transporte",
+        "messages": [
+            {
+                "question": "¿Dónde están las oficinas (delegaciones) de Movilidad y Transporte y cuál es su horario?",
+                "answer": "Ubicaciones: Hay 8 delegaciones en los municipios de Apizaco, Calpulalpan, Chiautempan, Huamantla, San Pablo del Monte, Tlaxcala, Tlaxco y Zacatelco. Flexibilidad: Puedes realizar tu trámite en cualquier delegación, sin importar tu municipio de residencia. Horario de atención: Lunes a Viernes de 8:00 a 13:30 horas."
+            }
+        ]
+    },
+    {
+        "topic": "Impuestos Estatales",
+        "messages": [
+            {
+                "question": "¿Qué impuestos estatales puedo pagar en línea?",
+                "answer": "A través de la Oficina Virtual (af-oficina-virtual.sefintlax.gob.mx) se pueden declarar y pagar los siguientes impuestos: Impuesto Sobre Nóminas (ISN), Impuesto Sobre la Prestación de Servicios de Hospedaje, Impuesto Sobre Ejercicio de Profesiones."
+            }
+        ]
+    },
+    {
+        "topic": "Factura (CFDI) por Pagos al Gobierno",
+        "messages": [
+            {
+                "question": "¿Cómo obtengo una factura (CFDI) por un pago realizado al gobierno de Tlaxcala?",
+                "answer": "Plataforma: cfdingresos.finanzastlax.gob.mx. Procedimiento: Ingresar los datos del recibo de pago. Proporcionar un correo electrónico. Los archivos .pdf y .xml del CFDI serán enviados al correo registrado."
+            }
+        ]
+    },
+    {
+        "topic": "Métodos de Pago Oficina Virtual",
+        "messages": [
+            {
+                "question": "¿Qué métodos de pago acepta la Oficina Virtual de Finanzas?",
+                "answer": "La Oficina Virtual (af-oficina-virtual.sefintlax.gob.mx) acepta múltiples métodos de pago: En línea: Tarjeta de crédito o débito. Ventanilla bancaria: Generando una línea de captura para pagar en HSBC, Scotiabank, Santander, Citibanamex, BBVA y Banorte. Tiendas de conveniencia: OXXO y tiendas afiliadas a ANTAD. Nota: El pago en OXXO puede tardar hasta 5 días hábiles en reflejarse. Medios digitales: Transferencia SPEI y pago con código QR (CoDi®) desde la app de BBVA."
+            }
+        ]
+    },
+    {
+        "topic": "Acta de Nacimiento en Línea",
+        "messages": [
+            {
+                "question": "¿Cómo obtengo una copia certificada de mi acta de nacimiento en línea?",
+                "answer": "Plataforma: Es un trámite federal que se realiza en gob.mx/ActaNacimiento. Procedimiento: Buscar el registro usando la CURP o datos personales. Verificar los datos en la vista previa. Realizar el pago en línea con tarjeta de crédito/débito. Descargar el acta en formato PDF, la cual es válida para cualquier trámite oficial. ¿Qué hago si hay un error? No realices el pago. Debes iniciar un trámite de corrección o aclaración administrativa en las oficinas del Registro Civil."
+            }
+        ]
+    },
+    {
+        "topic": "Costos de Actas Certificadas",
+        "messages": [
+            {
+                "question": "¿Cuál es el costo de las actas certificadas en Tlaxcala?",
+                "answer": "Los costos para el año 2025 son los siguientes: Tipo de Acta Formato Simple (Extracto) Formato Completo (Copia fiel) Nacimiento $169.71 MXN $282.85 MXN Matrimonio $339.42 MXN $565.70 MXN Defunción $169.71 MXN $282.85 MXN Divorcio $339.42 MXN $565.70 MXN"
+            }
+        ]
+    },
+    {
+        "topic": "Programa Bienestar para Tu Salud",
+        "messages": [
+            {
+                "question": "¿Qué necesito para inscribirme al programa 'Bienestar para Tu Salud'?",
+                "answer": "Población objetivo: Personas sin acceso a servicios de salud institucionales. Requisitos (copia simple): Identificación oficial vigente, CURP, Comprobante de domicilio reciente. Beneficios: Consulta médica, odontológica, optometría, análisis clínicos y farmacia. Ubicaciones: Hay Unidades de Bienestar en 11 municipios: Calpulalpan, Huamantla, Ixtacuixtla, Contla, Nanacamilpa, San Pablo del Monte, Tetla, Tlaxco, Papalotla, Yauhquemehcan y Zacatelco."
+            }
+        ]
+    },
+    {
+        "topic": "Certificados de Nacimiento y Defunción",
+        "messages": [
+            {
+                "question": "¿Los certificados de nacimiento y defunción expedidos en hospitales tienen costo?",
+                "answer": "No. Todos los trámites para la expedición de certificados de nacimiento y defunción dentro de las unidades médicas del O.P.D. Salud de Tlaxcala y del IMSS-Bienestar son totalmente gratuitos."
+            }
+        ]
+    },
+    {
+        "topic": "Duplicado de Certificado Escolar",
+        "messages": [
+            {
+                "question": "¿Cómo obtengo un duplicado de mi certificado de primaria o secundaria?",
+                "answer": "Dependencia: SEPE-USET, Departamento de Registro y Certificación. Procedimiento: Es un trámite 100% presencial. Acudir a las oficinas de la SEPE-USET (Carretera Federal Libre Tlaxcala-Puebla Km 1.5, Col. Las Ánimas). Presentar los requisitos. Recibir una orden de pago y realizar el pago en la caja de la misma USET. Entregar la documentación completa con el comprobante de pago. Regresar en 3 días hábiles para recoger el duplicado. Requisitos: Antecedente escolar (ej. boleta), CURP, Acta de nacimiento, Dos fotografías tamaño infantil (blanco y negro). Para secundaria: Es indispensable presentar copia del kardex (solicitarlo en la escuela donde se concluyeron los estudios). Costo (Primaria): $33.00 MXN."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto Secretaría de Finanzas",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Secretaría de Finanzas (SEFIN)?",
+                "answer": "Titular: David Álvarez Ochoa. Dirección: Plaza de la Constitución No. 3, Col. Centro, Tlaxcala. Teléfono: (246) 46 50 900. Correo: ricardo.garciap@finanzastlax.gob.mx. Directorio de Oficinas Recaudadoras: Disponible en el portal de la SEFIN, con ubicaciones en Apizaco, Calpulalpan, Chiautempan, Huamantla, San Pablo del Monte, Tlaxcala, Tlaxco y Zacatelco."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto Secretaría de Movilidad y Transporte",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Secretaría de Movilidad y Transporte (SMyT)?",
+                "answer": "Titular: Marco Tulio Munive Temoltzin. Dirección: Hidalgo No. 17, Col. Centro, Apetatitlán. Teléfono: (246) 465 2960, ext. 3344."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto Coordinación del Registro Civil",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Coordinación del Registro Civil?",
+                "answer": "Dirección: Portal Hidalgo No. 5, Col. Centro, Tlaxcala. Teléfono: (246) 465 0900, ext. 1235."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto Secretaría de Salud",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Secretaría de Salud (SESA)?",
+                "answer": "Dirección: Molinito de Moya No. 1, San Esteban Tizatlán. Teléfono: (246) 46 21060. Correo: atencion.ciudadana@saludtlax.gob.mx."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto COEPRIST",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Comisión Estatal para la Protección contra Riesgos Sanitarios (COEPRIST)?",
+                "answer": "Dirección Temporal: Calle Tláloc No. 8, Tlaxcala Centro (debido a remodelación de sus oficinas principales)."
+            }
+        ]
+    },
+    {
+        "topic": "Contacto Secretaría de Educación Pública",
+        "messages": [
+            {
+                "question": "¿Cuál es el contacto de la Secretaría de Educación Pública (SEPE-USET)?",
+                "answer": "Titular: Homero Meneses Hernández. Dirección (Registro y Certificación): Carretera Federal Libre Tlaxcala-Puebla, Km 1.5, Col. Las Ánimas. Teléfono (Registro y Certificación): (246) 46 23 600, ext. 1803. Correo (Registro y Certificación): gcarro@septlaxcala.gob.mx."
+            }
+        ]
+    }
+]

@@ -1,0 +1,85 @@
+Loading documents...
+Loaded 31 documents.
+Creating vector store...
+Vector store created.
+Searching for: 'Constancia de No Inhabilitado'
+Found 5 hits.
+
+--- HIT 1 ---
+Source: C:\Users\DELL\Desktop\PythonPlayground\CitizenChatbot\data\faqs.json
+Content: Pregunta: ¿Qué necesito para inscribirme al programa 'Bienestar para Tu Salud'?
+Respuesta: Población objetivo: Personas sin acceso a servicios de salud institucionales. Requisitos (copia simple): Identificación oficial vigente, CURP, Comprobante de domicilio reciente. Beneficios: Consulta médica, odontológica, optometría, análisis clínicos y farmacia. Ubicaciones: Hay Unidades de Bienestar en 11 municipios: Calpulalpan, Huamantla, Ixtacuixtla, Contla, Nanacamilpa, San Pablo del Monte, Tetla, Tlaxco, Papalotla, Yauhquemehcan y Zacatelco.
+
+--- HIT 2 ---
+Source: C:\Users\DELL\Desktop\PythonPlayground\CitizenChatbot\data\faqs.json
+Content: Pregunta: ¿Cómo obtengo la Constancia de No Antecedentes Penales en Tlaxcala?
+Respuesta: Dependencia: Procuraduría General de Justicia del Estado (PGJE). Procedimiento: El trámite es 100% en línea. Ingresar al portal constanciasenlinea.pgjtlaxcala.gob.mx. Validar identidad con la CURP. Realizar el pago de derechos correspondiente. Descargar e imprimir el documento en formato PDF. Requisitos: CURP.
+
+--- HIT 3 ---
+Source: C:\Users\DELL\Desktop\PythonPlayground\CitizenChatbot\docs\procedures\certificado_escolar.md
+Content: # Duplicado de Certificado de Estudios
+
+## Dependencia
+SEPE-USET, Departamento de Registro y Certificación
+
+## Procedimiento
+- Es un trámite 100% presencial
+- Acudir a las oficinas de la SEPE-USET (Carretera Federal Libre Tlaxcala-Puebla Km 1.5, Col. Las Ánimas)
+- Presentar los requisitos
+- Recibir una orden de pago y realizar el pago en la caja de la misma USET
+- Entregar la documentación completa con el comprobante de pago
+- Regresar en 3 días hábiles para recoger el duplicado
+
+## Requisitos
+- Antecedente escolar (ej. boleta)
+- CURP
+- Acta de nacimiento
+- Dos fotografías tamaño infantil (blanco y negro)
+
+## Notas
+- Para secundaria: Es indispensable presentar copia del kardex (solicitarlo en la escuela donde se concluyeron los estudios)
+
+## Costo
+- Primaria: $33.00 MXN
+
+--- HIT 4 ---
+Source: C:\Users\DELL\Desktop\PythonPlayground\CitizenChatbot\docs\procedures\bienestar_salud.md
+Content: # Programa "Bienestar para Tu Salud"
+
+## Población Objetivo
+Personas sin acceso a servicios de salud institucionales
+
+## Requisitos (copia simple)
+- Identificación oficial vigente
+- CURP
+- Comprobante de domicilio reciente
+
+## Beneficios
+- Consulta médica
+- Consulta odontológica
+- Optometría
+- Análisis clínicos
+- Farmacia
+
+## Ubicaciones
+Hay Unidades de Bienestar en 11 municipios:
+- Calpulalpan
+- Huamantla
+- Ixtacuixtla
+- Contla
+- Nanacamilpa
+- San Pablo del Monte
+- Tetla
+- Tlaxco
+- Papalotla
+- Yauhquemehcan
+- Zacatelco
+
+--- HIT 5 ---
+Source: C:\Users\DELL\Desktop\PythonPlayground\CitizenChatbot\docs\procedures\acta_nacimiento.md
+Content: # Obtención de Acta de Nacimiento en Tlaxcala
+
+## Procedimiento en Línea
+- Plataforma: Es un trámite federal que se realiza en gob.mx/ActaNacimiento
+- Procedimiento: Buscar el registro usando la CURP o datos personales, verificar los datos en la vista previa, realizar el pago en línea con tarjeta de crédito/débito, descargar el acta en formato PDF, la cual es válida para cualquier trámite oficial
+- ¿Qué hago si hay un error? No realices el pago. Debes iniciar un trámite de corrección o aclaración administrativa en las oficinas del Registro Civil

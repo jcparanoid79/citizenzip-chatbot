@@ -161,7 +161,7 @@ async def get_status():
     """Get detailed status information"""
     return {
         "chatbot": "running",
-        "model": "gemini-2.0-flash-exp",
+        "model": "gemini-1.5-flash",
         "knowledge_base": "loaded" if vector_store is not None else "not_loaded",
         "document_count": len(vector_store._collection.get()) if vector_store else 0
     }
